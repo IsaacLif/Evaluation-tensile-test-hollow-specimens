@@ -30,15 +30,15 @@ def linear(x_values, y_values, y_errors): # Weighted linear regression y = a*x +
     return a, b, da, db
 
 
-file_paths = [os.path.join(os.getcwd(), "Daten Zugversuch", "AR1_1.txt"), # used data paths
-              os.path.join(os.getcwd(), "Daten Zugversuch", "AR150_1.txt"),
-              os.path.join(os.getcwd(), "Daten Zugversuch", "AR150_2.txt"),
-              os.path.join(os.getcwd(), "Daten Zugversuch", "AR150_3.txt"),
-              os.path.join(os.getcwd(), "Daten Zugversuch", "AR150_4.txt"),
-              os.path.join(os.getcwd(), "Daten Zugversuch", "H150_1.txt"),
-              os.path.join(os.getcwd(), "Daten Zugversuch", "H150_2.txt"),
-              os.path.join(os.getcwd(), "Daten Zugversuch", "H150_3.txt"),
-              os.path.join(os.getcwd(), "Daten Zugversuch", "H150_4.txt")
+file_paths = [os.path.join(os.getcwd(), "Data tensile-test", "AR1_1.txt"), # used data paths
+              os.path.join(os.getcwd(), "Data tensile-test", "AR150_1.txt"),
+              os.path.join(os.getcwd(), "Data tensile-test", "AR150_2.txt"),
+              os.path.join(os.getcwd(), "Data tensile-test", "AR150_3.txt"),
+              os.path.join(os.getcwd(), "Data tensile-test", "AR150_4.txt"),
+              os.path.join(os.getcwd(), "Data tensile-test", "H150_1.txt"),
+              os.path.join(os.getcwd(), "Data tensile-test", "H150_2.txt"),
+              os.path.join(os.getcwd(), "Data tensile-test", "H150_3.txt"),
+              os.path.join(os.getcwd(), "Data tensile-test", "H150_4.txt")
               ]
 
 names_1 = [ # Names for legend
